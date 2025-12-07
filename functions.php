@@ -378,5 +378,5 @@ add_action('init', 'minimal_seo_disable_emojis');
 /**
  * Incluir archivos adicionales
  */
-require_once MINIMAL_SEO_DIR . '/inc/template-functions.php';
-require_once MINIMAL_SEO_DIR . '/inc/customizer.php';
+require_once __DIR__ . '/inc/template-functions.php';
+require_once __DIR__ . '/inc/customizer.php';
