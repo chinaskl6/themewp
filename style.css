@@ -1,0 +1,16 @@
+/*
+Theme Name: Minimal SEO Theme
+Theme URI: https://example.com
+Author: Tu Nombre
+Author URI: https://example.com
+Description: Tema minimalista optimizado para SEO y Core Web Vitals. Diseñado para rendimiento máximo con HTML semántico y CSS modular.
+Version: 1.0.0
+Requires at least: 6.0
+Tested up to: 6.4
+Requires PHP: 8.2
+License: GNU General Public License v2 or later
+License URI: http://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: minimal-seo
+*/
+
+/* Este archivo es requerido por WordPress pero los estilos reales están en assets/css/ */
