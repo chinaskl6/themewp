@@ -11,7 +11,7 @@ if (!defined('ABSPATH')) {
 }
 
 // Definir constantes del tema
-define('MINIMAL_SEO_VERSION', '1.0.0');
+define('MINIMAL_SEO_VERSION', '1.0.1');
 define('MINIMAL_SEO_DIR', get_template_directory());
 define('MINIMAL_SEO_URI', get_template_directory_uri());
 
